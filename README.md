@@ -46,13 +46,6 @@ design-doc-automation/
 - システム設計を文書化して
 - 設計ドキュメントを作って
 
-**英語**
-- generate a design document
-- create design documentation
-- write a design doc for this project
-- document the system design
-- produce design documentation
-
 ### 2. エージェントワークフロー
 
 1. **インタビューフェーズ**: エージェントが構造化された質問を行い、設計要件を収集
